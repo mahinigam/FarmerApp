@@ -1,5 +1,13 @@
 # Kisaan Mitra
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/FarmerApp-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/FarmerApp-light.svg" />
+      <img alt="FarmerApp — adaptive editorial SVG plate" src="./assets/FarmerApp-light.svg" width="100%" />
+    </picture>
+</p>
+
 An innovative e-commerce platform developed using Java, JSP, JSTL, JUnit, JDBC, and MySQL inside Maven. This project aims to connect farmers directly with consumers while providing essential agricultural services like cold storage and transportation.
 
 ## Table of Contents
